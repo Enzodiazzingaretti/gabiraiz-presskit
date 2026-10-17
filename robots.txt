@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://presskit-gabiraiz.vercel.app/sitemap.xml
+Sitemap: https://gabiraiz-presskit.vercel.app/sitemap.xml
