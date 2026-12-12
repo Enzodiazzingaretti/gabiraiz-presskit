@@ -100,7 +100,7 @@
     'form.sendMail': 'Send via email',
     'form.waDone': 'WhatsApp opened with your message.',
     'form.waAgain': 'Open it again',
-    'form.mailDone': 'If your email app didn’t open, write to gabiroot92@gmail.com.',
+    'form.mailDone': 'If your email app didn’t open, write to josegrancelliraiz@gmail.com.',
     'booking.copy': 'Copy',
     'booking.copyLabel': 'Copy email address',
     'booking.copied': 'Copied',
@@ -115,14 +115,14 @@
   var ES_EXTRA = {
     'form.waDone': 'Se abrió WhatsApp con tu mensaje.',
     'form.waAgain': 'Abrirlo de nuevo',
-    'form.mailDone': 'Si no se abrió tu correo, escribí a gabiroot92@gmail.com.',
+    'form.mailDone': 'Si no se abrió tu correo, escribí a josegrancelliraiz@gmail.com.',
     'booking.copied': 'Copiado',
     'booking.copiedStatus': 'Mail copiado'
   };
 
   var KEY = 'gabiraiz-lang';
   var WA = 'https://wa.me/5492612578445?text=';
-  var MAIL = 'gabiroot92@gmail.com';
+  var MAIL = 'josegrancelliraiz@gmail.com';
   var ES = {};          // lo que trae el HTML, para poder volver
   var current = 'es';
 
